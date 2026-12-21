@@ -15,7 +15,7 @@ def main():
     for doc in docs:
         print(f"  - {doc.metadata.get('source', '?'):32} "
               f"{count_tokens(doc.text):>5} tokens  "
-              f"[{doc.metadata.get('section', '?')}]")
+              f"[{doc.metadata.get('x', '?')}]")
 
     chunks = chunk_documents(docs, chunk_size=400, chunk_overlap=50)
     print(f"\nSplit into {len(chunks)} chunks (size=400 tokens, overlap=50).")
